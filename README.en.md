@@ -1,56 +1,18 @@
-<p align="center"><img src="img/ikon.png" width="96" alt="BASTION Disk"></p>
-
-<h1 align="center">BASTION Disk</h1>
-<p align="center"><b>See your disk filling up before it's full.</b><br>A tactical disk panel that docks on any edge of your Mac's screen.</p>
+<h1 align="center">BASTION Disk (retired)</h1>
 
 <p align="center"><a href="README.md">Türkçe</a> · <b>English</b></p>
 
-<p align="center">
-  <a href="https://github.com/dagcann34/BASTION-Disk/releases/latest"><b>⬇️ Free download (macOS 14+, Apple Silicon)</b></a>
-  &nbsp;·&nbsp; ⭐ Pro: inside the Mac App Store version
-</p>
+> **This edition is no longer developed.** There will be no new versions, license keys are not sold and no new keys are issued. Development continues in a separate app being prepared for the Mac App Store; a link will be added here once it is available.
 
-<p align="center"><img src="img/kapak.png" width="420" alt="BASTION Disk cover"></p>
+## If you already use it
 
-> **Language note:** The app's interface is currently in **Turkish only**. Menu and button names below are given in Turkish as they appear in the app, with an English translation in parentheses.
-
-## What it does
-
-- **SEE** — Free space, a segmented usage gauge and a live counter in the menu bar.
-- **FIND** — A TreeSize-style browser: folders sorted by size, hidden folders included (`~/Library`, `.cache`, package caches).
-- **CLEAN** — Move to Trash (undoable), or delete permanently with Pro. Core macOS folders are protected, sensitive locations get an extra warning, and every permanent action asks for confirmation.
-- **FOUR EDGES, ONE PANEL** — The panel sits on the bottom, top, left or right edge; other windows (maximized ones included) snap up to its edge.
-- **39 THEMES, 7 FAMILIES** — Pick your own fonts and backdrop, or use your own image.
-- **NO NETWORK, NO TELEMETRY** — The app never connects to any server.
-
-<p align="center"><img src="img/dort-kenar.png" width="380" alt="Four edges"> <img src="img/temalar.png" width="380" alt="Themes"></p>
-
-## Free and Pro
-
-The **BASTION Disk** you download here is **free**. License keys are no longer sold; the "PRO · 1.000 TL" link in the app is no longer used.
-
-Pro features unlock **inside** **BASTION Disk Pro**, a separate app that is a free download on the Mac App Store, with a one-time In-App Purchase (the App Store version is being prepared for release):
-
-| BASTION Disk Pro (Mac App Store) | Free | Pro — In-App Purchase, one-time |
-|---|---|---|
-| Free-space gauge, folder explorer, Move to Trash | ✓ | ✓ |
-| Screen-edge panel, menu bar counter | ✓ | ✓ |
-| Watched folders, size history, "what grew" | — | ✓ |
-| Low-space and growth alerts | — | ✓ |
-| All themes, fonts, backdrops and your own image | — | ✓ |
-
-Purchases and restores are handled by Apple (**Unlock Pro…** › **Restore Purchases**). It is not a subscription and works on all your Macs signed in with the same Apple Account.
-## Installation
-
-1. From the [Releases](https://github.com/dagcann34/BASTION-Disk/releases/latest) page, download **`BASTION.Disk.1.4.1.dmg`**.
-2. Open the DMG, drag **BASTION Disk** into **Applications** and open it from there. The app is signed with Developer ID and notarized by Apple, so no extra approval step is needed.
-3. **Permissions (once):** System Settings › Privacy & Security:
-   - **Accessibility** → turn on BASTION Disk (for window snapping).
-   - **Full Disk Access** → turn on BASTION Disk (so you are not asked folder by folder).
+- An installed copy of BASTION Disk keeps working; it has no network access and no telemetry.
+- License keys issued earlier remain valid in the installed version.
+- The last version, **1.4.1**, stays on the [Releases](https://github.com/dagcann34/BASTION-Disk/releases/tag/v1.4.1) page (signed with Developer ID and notarized by Apple).
 
 ## Verifying integrity
 
-You can check in Terminal that the downloaded files are unchanged (download `SHA256SUMS` into the same folder as the DMG):
+Download `SHA256SUMS` into the same folder as the DMG and run in Terminal:
 
 ```
 shasum -a 256 -c SHA256SUMS
@@ -60,16 +22,10 @@ shasum -a 256 -c SHA256SUMS
 e0d0ab9c0e2c13eb87b6b52167b38155e2f7132fc46581ea280c979232c2cb94  BASTION.Disk.1.4.1.dmg
 ```
 
-## Security notes
-
-- No network access, no telemetry. Hardened Runtime is on; the only extra entitlement is sending Finder a command to empty the Trash (Apple Events).
-- The core macOS folders themselves and the system volume cannot be deleted; every permanent action asks for a separate confirmation; admin deletion is done only through macOS's own password dialog.
-- Signed with Developer ID, notarized by Apple and stapled.
-
 ## Uninstalling
 
 Run **`BASTION.Disk.i.Kaldir.command`** from Releases: it moves the app to the Trash and removes its login item and settings.
 
 ---
 
-© 2026 Dağcan Nural · BASTION. All rights reserved. This repository hosts only installer files and documentation; the source code is not published. The free version may be used for personal and commercial purposes; Pro features may be used only with a purchased license key. The software is provided "as is".
+© 2026 Dağcan Nural · BASTION. All rights reserved. This repository hosts only installer files and documentation; the source code is not published. The software is provided "as is".
